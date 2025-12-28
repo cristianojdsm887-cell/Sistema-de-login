@@ -1,0 +1,33 @@
+#telaParabens {
+    display: none;
+}
+body{
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+button{
+    cursor: pointer;
+}
+h2 {
+    text-align: center;
+}
+p {
+    text-align:center ;
+    font-size: 24px;
+}
+#cadastroFeedback{
+    font-size: 14px;
+}
+#loginFeedback{
+    font-size: 14px;
+}
